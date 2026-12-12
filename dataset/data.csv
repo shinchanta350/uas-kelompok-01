@@ -1,0 +1,31 @@
+id,nama_resep,kategori,bahan
+1,Ayam Kecap,Ayam,ayam;bawang merah;bawang putih;cabai;kecap;gula;garam;minyak
+2,Ayam Goreng Lengkuas,Ayam,ayam;bawang merah;bawang putih;lengkuas;garam;minyak
+3,Ayam Bakar Kecap,Ayam,ayam;kecap;bawang merah;bawang putih;gula;jeruk nipis
+4,Soto Ayam,Ayam,ayam;bawang merah;bawang putih;kunyit;serai;daun jeruk;kol;telur;soun
+5,Opor Ayam,Ayam,ayam;santan;bawang merah;bawang putih;lengkuas;daun salam;gula;garam
+6,Rendang Daging,Daging,daging sapi;santan;cabai;bawang merah;bawang putih;serai;lengkuas;daun jeruk
+7,Semur Daging,Daging,daging sapi;kecap;bawang merah;bawang putih;gula;garam;kentang
+8,Sate Ayam,Ayam,ayam;kacang tanah;kecap;bawang merah;bawang putih;gula
+9,Gulai Ikan,Ikan,ikan;santan;cabai;kunyit;serai;daun jeruk;garam
+10,Ikan Bakar Kecap,Ikan,ikan;kecap;bawang merah;bawang putih;jeruk nipis;gula
+11,Pepes Ikan,Ikan,ikan;cabai;bawang merah;bawang putih;kunyit;daun kemangi;daun pisang
+12,Sayur Asem,Sayur,jagung;kol;labu siam;kacang panjang;asam;bawang merah;bawang putih;cabai
+13,Sayur Lodeh,Sayur,santan;labu siam;kacang panjang;bawang merah;bawang putih;cabai;daun salam
+14,Tumis Kangkung,Sayur,kangkung;bawang merah;bawang putih;cabai;minyak;garam
+15,Oseng Tempe,Tahu Tempe,tempe;bawang merah;bawang putih;cabai;kecap;gula
+16,Tempe Bacem,Tahu Tempe,tempe;gula aren;bawang merah;bawang putih;garam;kecap
+17,Tahu Goreng,Tahu Tempe,tahu;bawang putih;garam;minyak
+18,Perkedel Kentang,Tahu Tempe,kentang;telur;bawang merah;bawang putih;garam;minyak
+19,Nasi Goreng,Nasi,nasi;bawang merah;bawang putih;kecap;telur;minyak;garam
+20,Mie Goreng,Mie,mie;bawang merah;bawang putih;kecap;telur;minyak;kol
+21,Bakso Sapi,Daging,daging sapi;tepung tapioka;bawang putih;garam
+22,Sambal Terasi,Sambal,cabai;terasi;bawang merah;garam;gula;jeruk nipis
+23,Sambal Bawang,Sambal,cabai;bawang merah;bawang putih;garam;minyak
+24,Pecel Sayur,Sayur,kangkung;kacang panjang;bayam;kacang tanah;cabai;gula aren;garam
+25,Gado-Gado,Sayur,kol;tahu;tempe;kacang tanah;cabai;gula aren;telur
+26,Bubur Kacang Hijau,Dessert,kacang hijau;santan;gula aren;daun pandan
+27,Pisang Goreng,Dessert,pisang;tepung terigu;gula;minyak
+28,Kolak Pisang,Dessert,pisang;santan;gula aren;daun pandan
+29,Sup Ayam,Sup,ayam;wortel;kentang;bawang merah;bawang putih;garam
+30,Urap Sayur,Sayur,kangkung;bayam;kacang panjang;kelapa parut;cabai;garam

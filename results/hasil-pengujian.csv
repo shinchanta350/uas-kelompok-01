@@ -1,0 +1,16 @@
+skenario,peringkat,nama_resep,kategori,jaccard,jumlah_cocok,rasio_terpenuhi,bahan_cocok
+Skenario 1 - Bahan umum dapur,1,Ayam Kecap,Ayam,0.5,4,1.0,"ayam, bawang putih, cabai, kecap"
+Skenario 1 - Bahan umum dapur,2,Ayam Bakar Kecap,Ayam,0.4286,3,0.75,"ayam, bawang putih, kecap"
+Skenario 1 - Bahan umum dapur,3,Oseng Tempe,Tahu Tempe,0.4286,3,0.75,"bawang putih, cabai, kecap"
+Skenario 1 - Bahan umum dapur,4,Sate Ayam,Ayam,0.4286,3,0.75,"ayam, bawang putih, kecap"
+Skenario 1 - Bahan umum dapur,5,Sambal Bawang,Sambal,0.2857,2,0.5,"bawang putih, cabai"
+Skenario 2 - Menambah bahan gula,1,Ayam Kecap,Ayam,0.625,5,1.0,"ayam, bawang putih, cabai, gula, kecap"
+Skenario 2 - Menambah bahan gula,2,Ayam Bakar Kecap,Ayam,0.5714,4,0.8,"ayam, bawang putih, gula, kecap"
+Skenario 2 - Menambah bahan gula,3,Oseng Tempe,Tahu Tempe,0.5714,4,0.8,"bawang putih, cabai, gula, kecap"
+Skenario 2 - Menambah bahan gula,4,Sate Ayam,Ayam,0.5714,4,0.8,"ayam, bawang putih, gula, kecap"
+Skenario 2 - Menambah bahan gula,5,Ikan Bakar Kecap,Ikan,0.375,3,0.6,"bawang putih, gula, kecap"
+Skenario 3 - Olahan ikan berkuah,1,Gulai Ikan,Ikan,0.7143,5,1.0,"daun jeruk, ikan, kunyit, santan, serai"
+Skenario 3 - Olahan ikan berkuah,2,Rendang Daging,Daging,0.3,3,0.6,"daun jeruk, santan, serai"
+Skenario 3 - Olahan ikan berkuah,3,Soto Ayam,Ayam,0.2727,3,0.6,"daun jeruk, kunyit, serai"
+Skenario 3 - Olahan ikan berkuah,4,Pepes Ikan,Ikan,0.2,2,0.4,"ikan, kunyit"
+Skenario 3 - Olahan ikan berkuah,5,Bubur Kacang Hijau,Dessert,0.125,1,0.2,santan
