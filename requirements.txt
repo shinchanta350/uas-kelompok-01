@@ -1,0 +1,4 @@
+# Dependensi proyek UAS Kelompok 1
+# Python 3.8 atau lebih baru (diuji pada Python 3.14.5)
+
+matplotlib>=3.5
